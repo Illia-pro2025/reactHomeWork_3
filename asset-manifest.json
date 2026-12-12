@@ -1,10 +1,13 @@
 {
   "files": {
-    "main.js": "/reactHomeWork_3/static/js/main.15047150.js",
+    "main.css": "/reactHomeWork_3/static/css/main.4f45ca3b.css",
+    "main.js": "/reactHomeWork_3/static/js/main.07cb23ff.js",
     "index.html": "/reactHomeWork_3/index.html",
-    "main.15047150.js.map": "/reactHomeWork_3/static/js/main.15047150.js.map"
+    "main.4f45ca3b.css.map": "/reactHomeWork_3/static/css/main.4f45ca3b.css.map",
+    "main.07cb23ff.js.map": "/reactHomeWork_3/static/js/main.07cb23ff.js.map"
   },
   "entrypoints": [
-    "static/js/main.15047150.js"
+    "static/css/main.4f45ca3b.css",
+    "static/js/main.07cb23ff.js"
   ]
 }
